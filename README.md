@@ -3,13 +3,13 @@
 Draws a circle with the midpoint circle algorithm, in C and SDL2.
 
 **Created:** February 2026 or earlier  
-**Last changed:** February 2026 or earlier
+**Last changed:** 1 February 2026
 
 ## About
 
 SDL2 has no function for drawing circles, so this program does it by hand. It calculates one eighth of the outline and mirrors it to get the other seven. The circle can also be filled, by drawing a line between each pair of mirrored points.
 
-I use the same method in [verlet-points](https://github.com/sewmo/verlet-points) and [verlet-sticks](https://github.com/sewmo/verlet-sticks).
+I use the same method in [verlet-points](https://github.com/sewmo/verlet-points).
 
 ## Tools and libraries
 
@@ -42,5 +42,3 @@ Press Q to quit. The position, radius, thickness and fill are set in `myCircle`,
 ## License
 
 MIT, see [LICENSE](LICENSE).
-
-Code by [sewmo](https://github.com/sewmo). Claude wrote this README and set up the repository.
